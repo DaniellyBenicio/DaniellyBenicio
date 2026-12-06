@@ -26,6 +26,19 @@ Desenvolvedora full stack e mestranda em Ciência da Computação. Trabalho com 
 | [PortApp](https://github.com/DaniellyBenicio/portApp) | Apoio à avaliação de alunos da Educação de Jovens e Adultos | Flutter |
 | [Sistema CTP](https://github.com/DaniellyBenicio/sistema_ctp_front) | Front-end de sistema institucional do IFCE Campus Cedro | React, Material UI |
 
+## Atividade / Activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=DaniellyBenicio&locale=pt_BR&hide_border=true&theme=transparent&ring=0A66C2&fire=0A66C2&currStreakLabel=0A66C2" alt="Sequência de contribuições" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DaniellyBenicio/DaniellyBenicio/output/github-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/DaniellyBenicio/DaniellyBenicio/output/github-snake.svg" alt="Gráfico de contribuições" />
+  </picture>
+</p>
+
 ## Contato / Contact
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Danielly%20Benício-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/danielly-ben%C3%ADcio/)
