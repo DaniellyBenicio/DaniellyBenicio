@@ -6,14 +6,14 @@ Desenvolvedora full stack e mestranda em Ciência da Computação. Trabalho com 
 
 📍 Lavras da Mangabeira, CE - Brasil
 
-## Tecnologias / Tech stack
+## Habilidades / Skills
 
-- **Front-end:** React, Material UI, HTML, CSS, JavaScript
-- **Back-end:** Node.js, Express, Sequelize, MySQL, Java
-- **Mobile:** Flutter, Dart
-- **Machine Learning:** Python, Jupyter, TensorFlow Lite
+- **Linguagens / Languages:** Python, Java, JavaScript, TypeScript, HTML, CSS, SQL, PHP, Dart
+- **Frameworks e tecnologias / Frameworks & tools:** React, Angular, Spring Boot, Laravel, Flutter, Tailwind CSS, APIs REST, Git, Docker
+- **Fundamentos / Fundamentals:** Algoritmos, POO, Testes Unitários, Modelagem de Banco de Dados
+- **Idiomas / Languages spoken:** Português (nativo), Inglês (intermediário)
 
-[![Tecnologias](https://skillicons.dev/icons?i=react,js,html,css,nodejs,express,mysql,java,flutter,dart,python,tensorflow,git)](https://skillicons.dev)
+[![Tecnologias](https://skillicons.dev/icons?i=python,java,js,ts,html,css,mysql,php,dart,react,angular,spring,laravel,flutter,tailwind,git,docker)](https://skillicons.dev)
 
 ## Projetos em destaque / Featured projects
 
