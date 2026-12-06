@@ -1,6 +1,6 @@
 # Danielly Benício
 
-Desenvolvedora full stack e mestranda em Ciência da Computação. Trabalho com aplicações web e mobile e com machine learning, principalmente modelos aplicados à educação.
+Desenvolvedora full stack e mestranda em Ciência da Computação. Trabalho com aplicações web, mobile e com machine learning, principalmente modelos aplicados à educação e saúde.
 
 *Full stack developer and Computer Science master's student. I build web and mobile applications and work with machine learning, mostly models applied to education.*
 
